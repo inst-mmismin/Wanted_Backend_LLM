@@ -114,7 +114,7 @@ LLM_System/
 ├── README.md
 ├── requirements.txt
 ├── docs/
-│   ├── api_spec.md              # API 명세서 
+│   └── api_spec.md              # API 명세서 
 ├── ollama/
 │   ├── start.sh                 # Ollama 실행 (Mac / Linux)
 │   └── start.bat                # Ollama 실행 (Window)
